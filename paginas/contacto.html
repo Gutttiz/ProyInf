@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <title>Contacto - Puño de Hierro</title>
+    <style>
+        body { font-family: 'Roboto', sans-serif; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="../index.html">PUÑO DE HIERRO</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white-50" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="clases.html">Clases</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="horarios.html">Horarios</a></li>
+                    <li class="nav-item"><a class="nav-link text-white-50" href="galeriadefotos.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="bg-dark text-white" style="margin-top: 56px;">
+        <div class="container py-5">
+            <div class="row py-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-light mb-3">Contacto</h1>
+                    <p class="fs-5 fw-light text-white-50">Estamos para ayudarte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO Y DATOS -->
+    <section class="bg-white py-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                
+                <!-- FORMULARIO -->
+                <div class="col-lg-7">
+                    <h2 class="h5 fw-normal text-dark mb-4">Envianos tu consulta</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label text-secondary small">Nombre completo</label>
+                            <input type="text" class="form-control border-secondary" id="nombre" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-secondary small">Email</label>
+                            <input type="email" class="form-control border-secondary" id="email" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label text-secondary small">Teléfono</label>
+                            <input type="tel" class="form-control border-secondary" id="telefono">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="motivo" class="form-label text-secondary small">Motivo de consulta</label>
+                            <select class="form-select border-secondary" id="motivo" required>
+                                <option value="">Seleccionar...</option>
+                                <option value="info">Información general</option>
+                                <option value="planes">Planes y precios</option>
+                                <option value="clases">Clases grupales</option>
+                                <option value="personal">Entrenamiento personal</option>
+                                <option value="visita">Agendar visita</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="mensaje" class="form-label text-secondary small">Mensaje</label>
+                            <textarea class="form-control border-secondary" id="mensaje" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-dark btn-lg w-100">Enviar consulta</button>
+                    </form>
+                </div>
+                
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="col-lg-5">
+                    <h3 class="h5 fw-normal text-dark mb-4">Información de contacto</h3>
+                    
+                    <div class="mb-4">
+                        <h4 class="h6 fw-normal text-dark mb-2">Dirección</h4>
+                        <p class="text-secondary mb-0">Av. Rivadavia 12345</p>
+                        <p class="text-secondary mb-3">Ciudad Autónoma de Buenos Aires</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="h6 fw-normal text-dark mb-2">Teléfono</h4>
+                        <p class="text-secondary mb-0">(011) 4567-8900</p>
+                        <p class="text-secondary mb-3">WhatsApp: +54 9 11 4567-8900</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="h6 fw-normal text-dark mb-2">Email</h4>
+                        <p class="text-secondary mb-0">info@punodehierro.com</p>
+                        <p class="text-secondary mb-3">consultas@punodehierro.com</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="h6 fw-normal text-dark mb-2">Horarios de atención</h4>
+                        <p class="text-secondary mb-1">Lunes a viernes: 9:00 - 21:00</p>
+                        <p class="text-secondary mb-1">Sábados: 10:00 - 18:00</p>
+                        <p class="text-secondary mb-0">Domingos: Cerrado</p>
+                    </div>
+
+                    <div class="bg-light p-4 mt-4">
+                        <h4 class="h6 fw-normal text-dark mb-3">Redes sociales</h4>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-secondary text-decoration-none">Instagram</a>
+                            <a href="#" class="text-secondary text-decoration-none">Facebook</a>
+                            <a href="#" class="text-secondary text-decoration-none">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="bg-light py-5">
+        <div class="container py-5">
+            <h2 class="h5 fw-normal text-dark mb-4 text-center">¿Cómo llegar?</h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <!-- Mapa de placeholder - en producción sería Google Maps embebido -->
+                    <div class="bg-secondary" style="height: 400px; display: flex; align-items: center; justify-content: center;">
+                        <div class="text-center text-white">
+                            <p class="mb-2">Av. Rivadavia 12345, CABA</p>
+                            <p class="small mb-0">Aquí iría el mapa interactivo de Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-lg-10 mx-auto">
+                    <div class="bg-white p-4 shadow-sm">
+                        <h3 class="h6 fw-normal text-dark mb-3">Transporte público</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p class="text-secondary small mb-2"><strong>Subte:</strong> Línea A - Estación Primera Junta (3 cuadras)</p>
+                                <p class="text-secondary small mb-2"><strong>Colectivos:</strong> 1, 7, 26, 84, 92, 103, 132, 180</p>
+                            </div>
+                            <div class="col-md-6">
+                                <p class="text-secondary small mb-2"><strong>Tren:</strong> Línea Sarmiento - Estación Caballito (8 cuadras)</p>
+                                <p class="text-secondary small mb-0"><strong>Estacionamiento:</strong> Disponible en la zona</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-white py-5">
+        <div class="container py-5">
+            <h2 class="h5 fw-normal text-dark mb-4 text-center">Preguntas frecuentes</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    
+                    <div class="accordion accordion-flush" id="faqAccordion">
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-normal" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    ¿Necesito experiencia previa para inscribirme?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    No, nuestro gimnasio está diseñado para todos los niveles. Contamos con instructores que te ayudarán a comenzar de forma segura y efectiva.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-normal" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    ¿Puedo probar una clase antes de inscribirme?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Sí, ofrecemos una clase de prueba gratuita. Contactanos para coordinar tu visita y probar las instalaciones.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-normal" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    ¿Qué debo traer para entrenar?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Ropa deportiva cómoda, zapatillas adecuadas, toalla y botella de agua. Contamos con vestuarios y duchas disponibles.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-normal" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    ¿Hay estacionamiento disponible?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Sí, hay estacionamiento en la zona y también llegás fácil en transporte público. Estamos a 3 cuadras del subte.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-normal" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    ¿Puedo congelar mi membresía?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    Sí, podés congelar tu membresía por razones médicas o viaje presentando la documentación correspondiente. Consultá condiciones en recepción.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="text-white mb-1 fw-normal">Puño de Hierro</p>
+                    <p class="text-white-50 small mb-0">Gimnasio profesional</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="../index.html" class="text-white-50 text-decoration-none small me-3">Inicio</a>
+                    <a href="clases.html" class="text-white-50 text-decoration-none small me-3">Clases</a>
+                    <a href="galeriadefotos.html" class="text-white-50 text-decoration-none small me-3">Galería</a>
+                    <a href="contacto.html" class="text-white-50 text-decoration-none small">Contacto</a>
+                </div>
+            </div>
+            <hr class="bg-secondary my-3 opacity-25">
+            <div class="text-center">
+                <p class="text-white-50 small mb-0">© 2025 Puño de Hierro</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
